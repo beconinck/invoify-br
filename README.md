@@ -1,3 +1,5 @@
+![invoify-br](./assets/banner.jpg)
+
 # Invoify BR: faturas e recibos com CPF/CNPJ e Pix
 
 Gerador de faturas e recibos em PDF, feito para prestadores de serviço, freelancers, MEIs e pequenas empresas do Brasil. Você preenche o formulário, vê a prévia ao vivo, escolhe um dos 13 modelos e baixa um PDF com **CPF/CNPJ**, **valores em R$**, **total por extenso em reais** e **QR Code Pix com o valor já preenchido**.
